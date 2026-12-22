@@ -38,7 +38,7 @@
 ```bash
 npm install
 REDIS_URL='rediss://...' npm run dev
-# 另一种子：客户端填 ws://127.0.0.1:24400/api/ws
+# 另一种方式：客户端填 ws://127.0.0.1:24400/api/ws
 ```
 
 `npm run typecheck` 可做静态类型检查。裸 TCP 版仍保留在 `VibrancyLink.Server/`，
